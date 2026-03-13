@@ -1,0 +1,65 @@
+.table{
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+.table li{
+    display: inline;
+    padding-inline: 5px;
+}
+
+a[href]{
+    color: green;
+    font-style: italic;
+    text-decoration: none;
+}
+.images{
+ text-align: center;   
+}
+img{
+    display: block;
+    width: 100%;
+}
+.images img{
+    text-align: center;
+    margin: auto;
+    width: 5%;
+    display: inline;
+}
+.images1 img{
+    width: 2%;
+}
+.para2::first-letter{
+    color: red;
+    font-size: 2em;
+    font-weight: bolder;
+}
+.images span{
+    color: red;
+}
+.goog img{
+    margin-right: auto;
+    width: 10%;
+}
+.list li{
+    list-style-type: lower-alpha;
+}
+.para1::first-letter{
+    color: yellow;
+    font-size: 2em;
+    font-weight: bold;
+    font-style: italic;
+}
+.link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lastimage{
+    width: 20%;
+}
+.last{
+    width: 150%;
+}
+.alia img{
+    width: 10%;
+}
